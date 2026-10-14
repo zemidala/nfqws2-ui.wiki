@@ -1,0 +1,1 @@
+<p align="center"><sub><b>nfqws2-ui</b> · <a href="https://github.com/zemidala/nfqws2-ui/releases/latest">Скачать</a> · <a href="https://t.me/nfqws2_ui">Чат в Telegram</a> · <a href="https://github.com/zemidala/nfqws2-ui/discussions">Обсуждения</a> · <a href="https://github.com/zemidala/nfqws2-ui/issues">Issues</a> · инструкция для версии 1.15</sub></p>
