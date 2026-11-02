@@ -2,24 +2,24 @@
 
 <sub>НАЧАЛО</sub>
 
-<img src="images/n1.png" height="16"> [Как это работает](1.-Как-это-работает)<br>
-<img src="images/n2.png" height="16"> [Установка на OpenWrt](2.-Установка-на-OpenWrt)<br>
-<img src="images/n3.png" height="16"> [Установка на Keenetic](3.-Установка-на-Keenetic)<br>
-<img src="images/n4.png" height="16"> [Знакомство с интерфейсом](4.-Знакомство-с-интерфейсом)
+<img src="images/ns1.png" height="19" align="top"> [Как это работает](1.-Как-это-работает)<br>
+<img src="images/ns2.png" height="19" align="top"> [Установка на OpenWrt](2.-Установка-на-OpenWrt)<br>
+<img src="images/ns3.png" height="19" align="top"> [Установка на Keenetic](3.-Установка-на-Keenetic)<br>
+<img src="images/ns4.png" height="19" align="top"> [Знакомство с интерфейсом](4.-Знакомство-с-интерфейсом)
 
 <sub>РАБОТА</sub>
 
-<img src="images/n5.png" height="16"> [Сайт не открывается](5.-Сайт-не-открывается)<br>
-<img src="images/n6.png" height="16"> [Обзор](6.-Обзор)<br>
-<img src="images/n7.png" height="16"> [Проверка сайта](7.-Проверка-сайта)<br>
-<img src="images/n8.png" height="16"> [Наблюдение](8.-Наблюдение)<br>
-<img src="images/n9.png" height="16"> [Профили и списки](9.-Профили-и-списки)<br>
-<img src="images/n10.png" height="16"> [Система](10.-Система)
+<img src="images/ns5.png" height="19" align="top"> [Сайт не открывается](5.-Сайт-не-открывается)<br>
+<img src="images/ns6.png" height="19" align="top"> [Обзор](6.-Обзор)<br>
+<img src="images/ns7.png" height="19" align="top"> [Проверка сайта](7.-Проверка-сайта)<br>
+<img src="images/ns8.png" height="19" align="top"> [Наблюдение](8.-Наблюдение)<br>
+<img src="images/ns9.png" height="19" align="top"> [Профили и списки](9.-Профили-и-списки)<br>
+<img src="images/ns10.png" height="19" align="top"> [Система](10.-Система)
 
 <sub>ЕСЛИ ЧТО-ТО НЕ ТАК</sub>
 
-<img src="images/n11.png" height="16"> [Решение возможных проблем](11.-Решение-возможных-проблем)<br>
-<img src="images/n12.png" height="16"> [Удаление](12.-Удаление)
+<img src="images/ns11.png" height="19" align="top"> [Решение возможных проблем](11.-Решение-возможных-проблем)<br>
+<img src="images/ns12.png" height="19" align="top"> [Удаление](12.-Удаление)
 
 ---
 
